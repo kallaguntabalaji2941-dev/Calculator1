@@ -1,0 +1,22 @@
+ body{
+    font-size: large;
+    text-align: center;
+    margin: 0%;
+    padding: 0%;
+ }
+.footer{ 
+   display: flex;
+   height: 10px;
+   text-align: center;
+ }
+ body{
+    
+    background-size: cover;
+    background-color: aqua;
+    background: url(backup.png);
+    
+ }
+.container{
+   align-items: center;
+   
+}

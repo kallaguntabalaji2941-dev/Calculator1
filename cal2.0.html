@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link type="text\css" rel="stylesheet" href="../Calculator2.0/cal2.0.css"></link>
+</head>
+<body>
+    <div class="container" style="background-color: aqua;" style="align-items: center;" style="justify-content: center;" style="text-align: center;">
+  <div class="calc-box">
+    <h2>🧮 Calculator</h2>
+    <input id="num1" type="number" placeholder="Enter first number"><br>
+    <input id="num2" type="number" placeholder="Enter second number"><br>
+    <div>
+      <button onclick="calc('+')">+</button>
+      <button onclick="calc('-')">−</button>
+      <button onclick="calc('*')">×</button>
+      <button onclick="calc('/')">÷</button>
+    </div>
+    <p id="result"></p>
+  </div>
+
+  <div class="history-box">
+    <h2>📜 History</h2>
+    <ul id="historyList"></ul>
+    <button class="clear-btn" onclick="clearHistory()">Clear History</button>
+  </div>
+</div>
+ <div class = "footer" style="background-color: rgb(223, 223, 50);">
+                    &copy: - KLJobportal by Dr.Balaji
+          </div>
+<script src="../Calculator2.0/cal2.0.js"></script>
+</body>
+</html>
